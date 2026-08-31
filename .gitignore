@@ -1,0 +1,4 @@
+pdfs/*.pdf
+pdfs/FluentTUIDoc-main/
+*.py
+*.tar.gz

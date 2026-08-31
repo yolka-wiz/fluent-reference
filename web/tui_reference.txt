@@ -1,0 +1,31 @@
+SOURCE: https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_ug/flu_ug_chp_tui.html
+PDF LINKS FOUND: 1
+- Fluent Text Command List | https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_tcl/flu_tcl.html
+
+Chapter 2: Text User Interface (TUI)
+
+Fluent User's Guide Contents Part III: Solution Mode | Print page Chapter 2: Text User Interface (TUI) The text user interface (TUI) in Fluent, also referred to as The Console , is written in a dialect of Lisp called Scheme. Users
+familiar with Scheme will be able to use the interpretive capabilities of the interface to
+create customized commands. The text-based menu system provides a hierarchical interface to the
+underlying procedural interface of the program. You can easily manipulate its operation with standard text-based
+tools—input can be saved in files, modified using text editors, and read back
+in to be executed. The text menu system is tightly integrated with the Scheme extension
+language, so it can easily be programmed to provide sophisticated control and
+customized functionality. A more complete description of the text-based interface, including a full list
+of commands is available in Fluent Text Command List . « 1.6. Using the Help System     Chapter 3: Reading and Writing Files » Contains proprietary and confidential information of ANSYS, Inc. and its subsidiaries and affiliates. Release 2025 R1 - © ANSYS, Inc. All rights reserved.
+
+SOURCE: https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_ug/flu_ug_chp_tui.html
+PDF LINKS FOUND: 1
+- Fluent Text Command List | https://ansyshelp.ansys.com/public/Views/Secured/corp/v242/en/flu_tcl/flu_tcl.html
+
+Chapter 2: Text User Interface (TUI)
+
+Fluent User's Guide Contents Part III: Solution Mode | Print page Chapter 2: Text User Interface (TUI) The text user interface (TUI) in Fluent, also referred to as The Console , is written in a dialect of Lisp called Scheme. Users
+familiar with Scheme will be able to use the interpretive capabilities of the interface to
+create customized commands. The text-based menu system provides a hierarchical interface to the
+underlying procedural interface of the program. You can easily manipulate its operation with standard text-based
+tools—input can be saved in files, modified using text editors, and read back
+in to be executed. The text menu system is tightly integrated with the Scheme extension
+language, so it can easily be programmed to provide sophisticated control and
+customized functionality. A more complete description of the text-based interface, including a full list
+of commands is available in Fluent Text Command List . « 1.6. Using the Help System     Chapter 3: Reading and Writing Files » Contains proprietary and confidential information of ANSYS, Inc. and its subsidiaries and affiliates. Release 2024 R2 - © ANSYS, Inc. All rights reserved.
